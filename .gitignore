@@ -1,3 +1,5 @@
 dist/
+.dist-staging/
+.mirror-candidate/
 __pycache__/
 .venv/

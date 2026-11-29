@@ -43,6 +43,10 @@ if __name__ == '__main__':
     if first == second and os.environ.get('GITHUB_ACTIONS') == 'true':
         report(second)
     if first and second:
-        refresh = subprocess.run([sys.executable, 'build.py', '--refresh'], timeout=180)
-        if refresh.returncode:
-            print('::warning::Falló la actualización de la API, se conserva el respaldo anterior.')
+        try:
+            refresh = subprocess.run([sys.executable, 'sync_mirror.py'], timeout=1200)
+        except subprocess.TimeoutExpired:
+            print('::warning::La captura excedió el tiempo disponible. Se conserva la copia anterior.')
+        else:
+            if refresh.returncode:
+                print('::warning::La sincronización no pasó las verificaciones. Se conserva la copia anterior.')

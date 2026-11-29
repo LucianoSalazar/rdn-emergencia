@@ -1,0 +1,17 @@
+@font-face {
+  font-family: Gabarito;
+  src: url('fonts/gabarito-latin.woff2') format('woff2');
+  font-display: swap;
+  font-weight: 400 900;
+}
+.mirror-note { padding: 1rem; background: #eef0fb; border-radius: .5rem; }
+.mirror-section-brand { background: #050b23; border-radius: .75rem; padding: .55rem 1rem; display: inline-block; }
+.mirror-section-brand img { width: min(290px, 75vw); height: auto; display: block; }
+.investiga-mirror { background: #050b23; border-radius: 1rem; padding: 1.25rem; }
+.investiga-mirror .section-heading a { color: #fff; }
+.mirror-weather { padding: 1rem; color: #151936; background: #fff; border-radius: .75rem; }
+.mirror-weather select { border: 1px solid #b6bdd2; padding: .4rem; border-radius: .4rem; font: inherit; }
+.mirror-weather [data-weather-days] { display: flex; flex-wrap: wrap; gap: .6rem; margin: .6rem 0; }
+.mirror-weather [data-weather-days] span { padding: .35rem .6rem; background: #eef4fd; border-radius: .3rem; }
+.article-content img, .article-content video { max-width: 100%; height: auto; }
+.mirror-pagination { display: flex; flex-wrap: wrap; gap: 1rem; margin-block: 1.2rem; }

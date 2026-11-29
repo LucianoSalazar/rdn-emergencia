@@ -9,9 +9,10 @@ assert root / 'index.html' in pages, 'Falta la portada'
 for page in pages:
     doc = BeautifulSoup(page.read_text(encoding='utf-8'), 'html.parser')
     assert doc.select_one('main h1'), page.name
-    assert not doc.select('script, iframe, form'), page.name
-    for element in doc.select('[href], img[src]'):
-        url = urlsplit(element.get('href', element.get('src')))
+    assert not doc.select('iframe, object, embed, script:not([src]), form:not(.search-form)'), page.name
+    assert not any(key.lower().startswith('on') for tag in doc.find_all(True) for key in tag.attrs), page.name
+    for element in doc.select('[href], [src], form[action]'):
+        url = urlsplit(element.get('href', element.get('src', element.get('action'))))
         if url.scheme or url.netloc or not url.path:
             continue
         target = (page.parent / url.path).resolve()

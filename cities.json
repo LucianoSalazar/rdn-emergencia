@@ -1,0 +1,19 @@
+{
+  "arica": ["Arica", "-18.4783", "-70.3126", "America/Santiago"],
+  "iquique": ["Iquique", "-20.2307", "-70.1357", "America/Santiago"],
+  "antofagasta": ["Antofagasta", "-23.6509", "-70.3975", "America/Santiago"],
+  "copiapo": ["Copiapó", "-27.3668", "-70.3323", "America/Santiago"],
+  "la-serena": ["La Serena", "-29.9027", "-71.2519", "America/Santiago"],
+  "valparaiso": ["Valparaíso", "-33.0472", "-71.6127", "America/Santiago"],
+  "santiago": ["Santiago", "-33.4489", "-70.6693", "America/Santiago"],
+  "rancagua": ["Rancagua", "-34.1708", "-70.7444", "America/Santiago"],
+  "talca": ["Talca", "-35.4264", "-71.6554", "America/Santiago"],
+  "chillan": ["Chillán", "-36.6066", "-72.1034", "America/Santiago"],
+  "concepcion": ["Concepción", "-36.8201", "-73.0444", "America/Santiago"],
+  "temuco": ["Temuco", "-38.7359", "-72.5904", "America/Santiago"],
+  "valdivia": ["Valdivia", "-39.8142", "-73.2459", "America/Santiago"],
+  "osorno": ["Osorno", "-40.5745", "-73.1335", "America/Santiago"],
+  "puerto-montt": ["Puerto Montt", "-41.4689", "-72.9411", "America/Santiago"],
+  "coyhaique": ["Coyhaique", "-45.5712", "-72.0683", "America/Coyhaique"],
+  "punta-arenas": ["Punta Arenas", "-53.1638", "-70.9171", "America/Punta_Arenas"]
+}
