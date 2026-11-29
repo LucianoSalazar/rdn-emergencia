@@ -1,0 +1,68 @@
+name: RDN Guardian 2.0
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rdn-guardian
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: write
+      issues: write
+    outputs:
+      publish: ${{ steps.build.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4==4.14.3
+      - name: Comprobar origen, generar copia y verificar enlaces
+        id: build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python guardian.py
+          python build.py
+          python verify.py
+          if [ -n "$(git status --porcelain -- publicaciones.json)" ]; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add publicaciones.json
+            git commit -m 'Conservar publicaciones públicas recuperadas de RDN'
+            git push
+            echo 'publish=true' >> "$GITHUB_OUTPUT"
+          elif [ "$GITHUB_EVENT_NAME" != schedule ]; then
+            echo 'publish=true' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.build.outputs.publish == 'true'
+        with:
+          path: dist
+
+  publish:
+    if: needs.snapshot.outputs.publish == 'true'
+    needs: snapshot
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar la edición de emergencia
+        uses: actions/deploy-pages@v4
+        id: deployment
