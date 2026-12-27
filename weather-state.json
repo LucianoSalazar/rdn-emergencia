@@ -2,25 +2,20 @@
   "arica": {
     "name": "Arica",
     "timezone": "America/Santiago",
-    "temp": 26,
-    "observed": "2026-12-27T01:15:22Z",
-    "summary": "Nublado",
-    "icon": "☁️",
+    "temp": 25,
+    "observed": "2026-12-27T08:16:55Z",
+    "summary": "Lluvia",
+    "icon": "🌧️",
     "days": [
       {
-        "date": "2026-12-26",
-        "max": 26,
-        "min": 26
-      },
-      {
         "date": "2026-12-27",
-        "max": 27,
+        "max": 28,
         "min": 25
       },
       {
         "date": "2026-12-28",
         "max": 28,
-        "min": 24
+        "min": 25
       },
       {
         "date": "2026-12-29",
@@ -31,61 +26,61 @@
         "date": "2026-12-30",
         "max": 29,
         "min": 26
+      },
+      {
+        "date": "2026-12-31",
+        "max": 29,
+        "min": 26
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:58:09 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:48:18 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "iquique": {
     "name": "Iquique",
     "timezone": "America/Santiago",
-    "temp": 25,
-    "observed": "2026-12-27T01:15:18Z",
+    "temp": 24,
+    "observed": "2026-12-27T08:16:34Z",
     "summary": "Parcialmente nublado",
     "icon": "⛅",
     "days": [
       {
-        "date": "2026-12-26",
-        "max": 25,
-        "min": 25
-      },
-      {
         "date": "2026-12-27",
-        "max": 28,
+        "max": 29,
         "min": 24
       },
       {
         "date": "2026-12-28",
-        "max": 30,
+        "max": 29,
         "min": 23
       },
       {
         "date": "2026-12-29",
         "max": 29,
-        "min": 22
+        "min": 23
       },
       {
         "date": "2026-12-30",
         "max": 30,
         "min": 24
+      },
+      {
+        "date": "2026-12-31",
+        "max": 30,
+        "min": 24
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:58:10 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:48:19 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "antofagasta": {
     "name": "Antofagasta",
     "timezone": "America/Santiago",
-    "temp": 22,
-    "observed": "2026-12-27T01:15:06Z",
-    "summary": "Despejado",
-    "icon": "☀️",
+    "temp": 20,
+    "observed": "2026-12-27T08:16:41Z",
+    "summary": "Poco nuboso",
+    "icon": "🌤️",
     "days": [
-      {
-        "date": "2026-12-26",
-        "max": 22,
-        "min": 22
-      },
       {
         "date": "2026-12-27",
         "max": 27,
@@ -98,39 +93,39 @@
       },
       {
         "date": "2026-12-29",
-        "max": 27,
-        "min": 21
+        "max": 26,
+        "min": 20
       },
       {
         "date": "2026-12-30",
         "max": 27,
         "min": 21
+      },
+      {
+        "date": "2026-12-31",
+        "max": 27,
+        "min": 22
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:33:02 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:32:23 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "copiapo": {
     "name": "Copiapó",
     "timezone": "America/Santiago",
-    "temp": 20,
-    "observed": "2026-12-27T01:15:16Z",
-    "summary": "Despejado",
-    "icon": "☀️",
+    "temp": 16,
+    "observed": "2026-12-27T08:16:34Z",
+    "summary": "Niebla",
+    "icon": "🌫️",
     "days": [
       {
-        "date": "2026-12-26",
-        "max": 20,
-        "min": 20
-      },
-      {
         "date": "2026-12-27",
-        "max": 31,
+        "max": 32,
         "min": 16
       },
       {
         "date": "2026-12-28",
-        "max": 32,
+        "max": 31,
         "min": 16
       },
       {
@@ -142,24 +137,24 @@
         "date": "2026-12-30",
         "max": 32,
         "min": 18
+      },
+      {
+        "date": "2026-12-31",
+        "max": 31,
+        "min": 18
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:58:12 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:48:21 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "la-serena": {
     "name": "La Serena",
     "timezone": "America/Santiago",
-    "temp": 19,
-    "observed": "2026-12-27T01:15:06Z",
-    "summary": "Despejado",
-    "icon": "☀️",
+    "temp": 17,
+    "observed": "2026-12-27T08:16:41Z",
+    "summary": "Poco nuboso",
+    "icon": "🌤️",
     "days": [
-      {
-        "date": "2026-12-26",
-        "max": 20,
-        "min": 19
-      },
       {
         "date": "2026-12-27",
         "max": 26,
@@ -167,7 +162,7 @@
       },
       {
         "date": "2026-12-28",
-        "max": 26,
+        "max": 25,
         "min": 17
       },
       {
@@ -179,24 +174,24 @@
         "date": "2026-12-30",
         "max": 26,
         "min": 18
+      },
+      {
+        "date": "2026-12-31",
+        "max": 25,
+        "min": 19
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:58:13 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:48:22 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "valparaiso": {
     "name": "Valparaíso",
     "timezone": "America/Santiago",
-    "temp": 20,
-    "observed": "2026-12-27T01:15:16Z",
+    "temp": 16,
+    "observed": "2026-12-27T08:16:41Z",
     "summary": "Despejado",
     "icon": "☀️",
     "days": [
-      {
-        "date": "2026-12-26",
-        "max": 21,
-        "min": 20
-      },
       {
         "date": "2026-12-27",
         "max": 26,
@@ -216,24 +211,24 @@
         "date": "2026-12-30",
         "max": 30,
         "min": 16
+      },
+      {
+        "date": "2026-12-31",
+        "max": 26,
+        "min": 17
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:58:14 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:37:27 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "santiago": {
     "name": "Santiago",
     "timezone": "America/Santiago",
-    "temp": 25,
-    "observed": "2026-12-27T01:15:18Z",
+    "temp": 18,
+    "observed": "2026-12-27T08:16:55Z",
     "summary": "Despejado",
     "icon": "☀️",
     "days": [
-      {
-        "date": "2026-12-26",
-        "max": 26,
-        "min": 25
-      },
       {
         "date": "2026-12-27",
         "max": 33,
@@ -247,30 +242,30 @@
       {
         "date": "2026-12-29",
         "max": 32,
-        "min": 19
+        "min": 18
       },
       {
         "date": "2026-12-30",
         "max": 34,
         "min": 19
+      },
+      {
+        "date": "2026-12-31",
+        "max": 36,
+        "min": 22
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:45:19 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:45:02 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "rancagua": {
     "name": "Rancagua",
     "timezone": "America/Santiago",
-    "temp": 19,
-    "observed": "2026-12-27T01:15:18Z",
+    "temp": 15,
+    "observed": "2026-12-27T08:16:55Z",
     "summary": "Despejado",
     "icon": "☀️",
     "days": [
-      {
-        "date": "2026-12-26",
-        "max": 19,
-        "min": 19
-      },
       {
         "date": "2026-12-27",
         "max": 30,
@@ -283,31 +278,31 @@
       },
       {
         "date": "2026-12-29",
-        "max": 29,
+        "max": 28,
         "min": 17
       },
       {
         "date": "2026-12-30",
         "max": 30,
         "min": 17
+      },
+      {
+        "date": "2026-12-31",
+        "max": 34,
+        "min": 18
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:58:16 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:48:25 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "talca": {
     "name": "Talca",
     "timezone": "America/Santiago",
-    "temp": 20,
-    "observed": "2026-12-27T01:15:06Z",
+    "temp": 15,
+    "observed": "2026-12-27T08:16:55Z",
     "summary": "Despejado",
     "icon": "☀️",
     "days": [
-      {
-        "date": "2026-12-26",
-        "max": 21,
-        "min": 20
-      },
       {
         "date": "2026-12-27",
         "max": 31,
@@ -320,31 +315,31 @@
       },
       {
         "date": "2026-12-29",
-        "max": 30,
+        "max": 29,
         "min": 16
       },
       {
         "date": "2026-12-30",
         "max": 30,
         "min": 16
+      },
+      {
+        "date": "2026-12-31",
+        "max": 33,
+        "min": 17
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:58:17 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:48:26 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "chillan": {
     "name": "Chillán",
     "timezone": "America/Santiago",
-    "temp": 18,
-    "observed": "2026-12-27T01:15:06Z",
+    "temp": 14,
+    "observed": "2026-12-27T08:16:41Z",
     "summary": "Despejado",
     "icon": "☀️",
     "days": [
-      {
-        "date": "2026-12-26",
-        "max": 19,
-        "min": 18
-      },
       {
         "date": "2026-12-27",
         "max": 30,
@@ -364,24 +359,24 @@
         "date": "2026-12-30",
         "max": 26,
         "min": 13
+      },
+      {
+        "date": "2026-12-31",
+        "max": 32,
+        "min": 14
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:57:38 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:48:27 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "concepcion": {
     "name": "Concepción",
     "timezone": "America/Santiago",
-    "temp": 16,
-    "observed": "2026-12-27T01:15:22Z",
+    "temp": 12,
+    "observed": "2026-12-27T08:16:46Z",
     "summary": "Despejado",
     "icon": "☀️",
     "days": [
-      {
-        "date": "2026-12-26",
-        "max": 18,
-        "min": 16
-      },
       {
         "date": "2026-12-27",
         "max": 25,
@@ -401,24 +396,24 @@
         "date": "2026-12-30",
         "max": 25,
         "min": 13
+      },
+      {
+        "date": "2026-12-31",
+        "max": 26,
+        "min": 13
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:58:19 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:48:28 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "temuco": {
     "name": "Temuco",
     "timezone": "America/Santiago",
-    "temp": 13,
-    "observed": "2026-12-27T01:15:18Z",
-    "summary": "Despejado",
-    "icon": "☀️",
+    "temp": 11,
+    "observed": "2026-12-27T08:16:46Z",
+    "summary": "Parcialmente nublado",
+    "icon": "⛅",
     "days": [
-      {
-        "date": "2026-12-26",
-        "max": 14,
-        "min": 13
-      },
       {
         "date": "2026-12-27",
         "max": 24,
@@ -438,24 +433,24 @@
         "date": "2026-12-30",
         "max": 21,
         "min": 10
+      },
+      {
+        "date": "2026-12-31",
+        "max": 25,
+        "min": 10
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:58:20 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:48:29 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "valdivia": {
     "name": "Valdivia",
     "timezone": "America/Santiago",
-    "temp": 15,
-    "observed": "2026-12-27T01:15:22Z",
+    "temp": 12,
+    "observed": "2026-12-27T08:16:41Z",
     "summary": "Despejado",
     "icon": "☀️",
     "days": [
-      {
-        "date": "2026-12-26",
-        "max": 16,
-        "min": 15
-      },
       {
         "date": "2026-12-27",
         "max": 26,
@@ -468,31 +463,31 @@
       },
       {
         "date": "2026-12-29",
-        "max": 19,
-        "min": 10
+        "max": 20,
+        "min": 11
       },
       {
         "date": "2026-12-30",
         "max": 20,
         "min": 10
+      },
+      {
+        "date": "2026-12-31",
+        "max": 23,
+        "min": 11
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:58:21 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:24:28 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "osorno": {
     "name": "Osorno",
     "timezone": "America/Santiago",
-    "temp": 14,
-    "observed": "2026-12-27T01:15:18Z",
+    "temp": 11,
+    "observed": "2026-12-27T08:16:34Z",
     "summary": "Despejado",
     "icon": "☀️",
     "days": [
-      {
-        "date": "2026-12-26",
-        "max": 15,
-        "min": 14
-      },
       {
         "date": "2026-12-27",
         "max": 22,
@@ -505,31 +500,31 @@
       },
       {
         "date": "2026-12-29",
-        "max": 17,
-        "min": 10
+        "max": 18,
+        "min": 11
       },
       {
         "date": "2026-12-30",
         "max": 18,
         "min": 9
+      },
+      {
+        "date": "2026-12-31",
+        "max": 20,
+        "min": 11
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:58:22 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:48:31 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "puerto-montt": {
     "name": "Puerto Montt",
     "timezone": "America/Santiago",
-    "temp": 15,
-    "observed": "2026-12-27T01:15:16Z",
-    "summary": "Despejado",
-    "icon": "☀️",
+    "temp": 14,
+    "observed": "2026-12-27T08:16:46Z",
+    "summary": "Poco nuboso",
+    "icon": "🌤️",
     "days": [
-      {
-        "date": "2026-12-26",
-        "max": 15,
-        "min": 15
-      },
       {
         "date": "2026-12-27",
         "max": 19,
@@ -549,24 +544,24 @@
         "date": "2026-12-30",
         "max": 16,
         "min": 12
+      },
+      {
+        "date": "2026-12-31",
+        "max": 17,
+        "min": 14
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:58:22 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:48:32 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "coyhaique": {
     "name": "Coyhaique",
     "timezone": "America/Coyhaique",
-    "temp": 12,
-    "observed": "2026-12-27T01:15:06Z",
-    "summary": "Poco nuboso",
-    "icon": "🌤️",
+    "temp": 11,
+    "observed": "2026-12-27T08:16:46Z",
+    "summary": "Nublado",
+    "icon": "☁️",
     "days": [
-      {
-        "date": "2026-12-26",
-        "max": 13,
-        "min": 12
-      },
       {
         "date": "2026-12-27",
         "max": 18,
@@ -574,36 +569,36 @@
       },
       {
         "date": "2026-12-28",
-        "max": 15,
-        "min": 9
+        "max": 14,
+        "min": 8
       },
       {
         "date": "2026-12-29",
-        "max": 12,
-        "min": 7
+        "max": 13,
+        "min": 6
       },
       {
         "date": "2026-12-30",
         "max": 17,
         "min": 6
+      },
+      {
+        "date": "2026-12-31",
+        "max": 21,
+        "min": 9
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:58:23 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:48:34 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   },
   "punta-arenas": {
     "name": "Punta Arenas",
     "timezone": "America/Punta_Arenas",
-    "temp": 12,
-    "observed": "2026-12-27T01:15:06Z",
+    "temp": 10,
+    "observed": "2026-12-27T08:16:41Z",
     "summary": "Lluvia",
     "icon": "🌧️",
     "days": [
-      {
-        "date": "2026-12-26",
-        "max": 12,
-        "min": 12
-      },
       {
         "date": "2026-12-27",
         "max": 14,
@@ -611,8 +606,8 @@
       },
       {
         "date": "2026-12-28",
-        "max": 11,
-        "min": 6
+        "max": 10,
+        "min": 7
       },
       {
         "date": "2026-12-29",
@@ -623,9 +618,14 @@
         "date": "2026-12-30",
         "max": 12,
         "min": 8
+      },
+      {
+        "date": "2026-12-31",
+        "max": 13,
+        "min": 10
       }
     ],
-    "last_modified": "Sun, 27 Dec 2026 01:58:24 GMT",
-    "expires": "2026-12-27T03:58:08.130570+00:00"
+    "last_modified": "Sun, 27 Dec 2026 08:48:35 GMT",
+    "expires": "2026-12-27T10:48:17.804243+00:00"
   }
 }
